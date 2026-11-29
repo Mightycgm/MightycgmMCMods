@@ -1,0 +1,92 @@
+name: Build All Mods
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - mod: simple-highlight
+            mc: "1.20.1"
+            loader: forge
+            java: "17"
+          - mod: simple-highlight
+            mc: "1.20.1"
+            loader: fabric
+            java: "17"
+          - mod: simple-highlight
+            mc: "1.20.1"
+            loader: neoforge
+            java: "17"
+          - mod: simple-highlight
+            mc: "1.21.1"
+            loader: forge
+            java: "21"
+          - mod: simple-highlight
+            mc: "1.21.1"
+            loader: fabric
+            java: "21"
+          - mod: simple-highlight
+            mc: "1.21.1"
+            loader: neoforge
+            java: "21"
+          - mod: baritone-mine-gui
+            mc: "1.20.1"
+            loader: forge
+            java: "17"
+          - mod: baritone-mine-gui
+            mc: "1.20.1"
+            loader: fabric
+            java: "17"
+          - mod: baritone-mine-gui
+            mc: "1.20.1"
+            loader: neoforge
+            java: "17"
+          - mod: baritone-mine-gui
+            mc: "1.21.1"
+            loader: forge
+            java: "21"
+          - mod: baritone-mine-gui
+            mc: "1.21.1"
+            loader: fabric
+            java: "21"
+          - mod: baritone-mine-gui
+            mc: "1.21.1"
+            loader: neoforge
+            java: "21"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK ${{ matrix.java }}
+        uses: actions/setup-java@v4
+        with:
+          java-version: ${{ matrix.java }}
+          distribution: temurin
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.8
+
+      - name: Build ${{ matrix.mod }} ${{ matrix.mc }} ${{ matrix.loader }}
+        working-directory: ${{ matrix.mod }}/${{ matrix.mc }}/${{ matrix.loader }}
+        run: gradle build --no-daemon
+
+      - name: Collect JAR
+        run: |
+          mkdir -p out
+          find "${{ matrix.mod }}/${{ matrix.mc }}/${{ matrix.loader }}/build/libs" -maxdepth 1 -name "*.jar" ! -name "*-sources.jar" ! -name "*-dev.jar" -exec cp {} out/ \;
+          ls -la out/
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.mod }}-${{ matrix.mc }}-${{ matrix.loader }}
+          path: out/*.jar
