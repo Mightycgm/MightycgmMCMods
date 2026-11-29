@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+[[mods]]
+modId="simpehighlight"
+version="1.1.0"
+displayName="Simple Highlight"
+authors="Mightycgm"
+description='''A lightweight client-side entity highlighter with range and whitelist GUI.'''
+[[dependencies.simpehighlight]]
+modId="forge"
+mandatory=true
+versionRange="[52,)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.simpehighlight]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="CLIENT"
