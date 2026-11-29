@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="baritoneminegui"
+version="1.0.0"
+displayName="Baritone Mine GUI"
+authors="Mightycgm"
+displayTest="IGNORE_ALL_VERSION"
+description='''A client-side GUI for Baritone #mine supporting all modded blocks with block icons, search, multi-select, and one-click Start/Stop.'''
+[[dependencies.baritoneminegui]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.baritoneminegui]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.baritoneminegui]]
+modId="baritoe"
+mandatory=false
+versionRange="[1.10,)"
+ordering="AFTER"
+side="CLIENT"
