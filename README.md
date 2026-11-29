@@ -22,10 +22,10 @@ A lightweight client-side entity highlighter with an in-game GUI, customizable d
 
 | Forge | Fabric | NeoForge |
 | :--- | :--- | :--- |
-| [1.20.1 Forge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-neoforge-1.1.0.jar) |
-| [1.21.1 Forge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-neoforge-1.1.0.jar) |
+| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-neoforge-1.1.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-neoforge-1.1.0.jar) |
 
-📁 Source: [`simple-highlight/`](./simple-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/tag/simple-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/tag/simple-highlight-1.21.1)
+📁 Source: [`simple-highlight/`](./simple-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/simple-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/simple-highlight-1.21.1)
 
 ---
 
@@ -47,10 +47,10 @@ A client-side graphical interface for Baritone's `#mine` command supporting all 
 
 | Forge | Fabric | NeoForge |
 | :--- | :--- | :--- |
-| [1.20.1 Forge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-forge-1.0.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-fabric-1.0.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-neoforge-1.0.0.jar) |
-| [1.21.1 Forge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-forge-1.0.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-fabric-1.0.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-neoforge-1.0.0.jar) |
+| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-forge-1.0.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-fabric-1.0.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-neoforge-1.0.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-forge-1.0.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-fabric-1.0.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-neoforge-1.0.0.jar) |
 
-📁 Source: [`baritone-mine-gui/`](./baritone-mine-gui) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/tag/baritone-mine-gui-1.20.1) · [1.21.1](https://github.com/Mightycgm/Mightycgm-s-Minecraft-Mods/releases/tag/baritone-mine-gui-1.21.1)
+📁 Source: [`baritone-mine-gui/`](./baritone-mine-gui) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.21.1)
 
 ---
 
