@@ -1,0 +1,10 @@
+{
+  "mobhighlight.configuration.title": "Mob Highlight Configs",
+  "mobhighlight.configuration.highlightRange": "Highlight Range (blocks)",
+  "mobhighlight.configuration.entityWhitelist": "Entity Whitelist",
+  "mobhighlight.configuration.highlightNamedEntities": "Highlight Named Entities",
+  "mobhighlight.configuration.highlightPlayers": "Highlight Players",
+  "key.categories.mobhighlight": "Mob Highlight",
+  "key.mobhighlight.highlight_mobs": "Toggle Entity Highlight (Default: H)",
+  "key.mobhighlight.open_gui": "Open Entity Highlight GUI (Default: Y)"
+}

@@ -4,7 +4,7 @@ A collection of lightweight client-side utility mods for **Minecraft 1.20.1** an
 
 ---
 
-## 1. Simple Highlight (`simpehighlight`)
+## 1. Mob Highlight (`mobhighlight`)
 
 A lightweight client-side entity highlighter with an in-game GUI, customizable detection range, and strict entity whitelist.
 
@@ -22,10 +22,10 @@ A lightweight client-side entity highlighter with an in-game GUI, customizable d
 
 | Forge | Fabric | NeoForge |
 | :--- | :--- | :--- |
-| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.20.1/simplehighlight-1.20.1-neoforge-1.1.0.jar) |
-| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/simple-highlight-1.21.1/simplehighlight-1.21.1-neoforge-1.1.0.jar) |
+| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-neoforge-1.1.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-neoforge-1.1.0.jar) |
 
-📁 Source: [`simple-highlight/`](./simple-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/simple-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/simple-highlight-1.21.1)
+📁 Source: [`mob-highlight/`](./mob-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.21.1)
 
 ---
 
