@@ -88,7 +88,7 @@ public class MineGuiScreen extends Screen implements Button.OnPress {
     @Override
     protected void init() {
         super.init();
-        this.rebuildWidgets();
+        this.clearWidgets();
         this.rowButtons.clear();
         this.rowButtonBlockMap.clear();
 
