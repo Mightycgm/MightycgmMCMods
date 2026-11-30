@@ -8,10 +8,9 @@ A client-side Minecraft mod that highlights entities with a glowing outline usin
 - `H` — Toggle Entity Highlight On/Off
 - `Y` — Open Entity Highlight GUI
 
-## Structure
-- `1.20.1/forge` — Minecraft 1.20.1 (Forge)
-- `1.20.1/fabric` — Minecraft 1.20.1 (Fabric + Fabric API)
-- `1.20.1/neoforge` — Minecraft 1.20.1 (NeoForge)
-- `1.21.1/forge` — Minecraft 1.21.1 (Forge)
-- `1.21.1/fabric` — Minecraft 1.21.1 (Fabric + Fabric API)
-- `1.21.1/neoforge` — Minecraft 1.21.1 (NeoForge)
+## Quick download links:
+
+| Forge | Fabric | NeoForge |
+| :--- | :--- | :--- |
+| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-neoforge-1.1.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-neoforge-1.1.0.jar) |

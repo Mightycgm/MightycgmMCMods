@@ -4,54 +4,58 @@ A collection of lightweight client-side utility mods for **Minecraft 1.20.1** an
 
 ---
 
-## Mods Included
+## 1. Mob Highlight (`mobhighlight`)
 
-### 1. Mob Highlight (`mobhighlight`)
-A lightweight client-side entity highlighter with an in-game GUI and customizable filter & range.
+A lightweight client-side entity highlighter with an in-game GUI, customizable detection range, and strict entity whitelist.
 
 - **Supported Versions:** `1.20.1, 1.21.1 | Forge & Fabric & NeoForge`
+- **Keybinds:** `H` (Toggle Highlight) · `Y` (Open Highlight GUI)
 - **Features:**
   - Toggle entity glowing highlight with a single keybind (`H` by default)
   - In-game configuration & entity whitelist GUI (`Y` by default)
-  - Browse all registered mobs/entities across all installed mods with search
+  - Browse and search all registered mobs/entities across all installed mods
   - Supports exact entity IDs (`minecraft:cow`), mod wildcards (`cataclysm:*`), players, and custom-named entities
   - Configurable detection range (`1` – `256` blocks)
-  - Multi-language support (`en_us`, `th_th`, `ru_ru`)
+  - Multi-language support (`en_us`, `th_th`)
 
-📁 Source: [`mob-highlight/`](./mob-highlight)
+**Quick download links:**
+
+| Forge | Fabric | NeoForge |
+| :--- | :--- | :--- |
+| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-neoforge-1.1.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-neoforge-1.1.0.jar) |
+
+📁 Source: [`mob-highlight/`](./mob-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.21.1)
 
 ---
 
-### 2. Baritone Mine GUI (`baritoneminegui`)
+## 2. Baritone Mine GUI (`baritoneminegui`)
+
 A client-side graphical interface for Baritone's `#mine` command supporting all vanilla and modded blocks.
 
 - **Supported Versions:** `1.20.1, 1.21.1 | Forge & Fabric & NeoForge`
+- **Keybind:** `-` (`MINUS`, Open Baritone Mine GUI)
 - **Requirement:** [Baritone](https://github.com/cabaletta/baritone) installed on the matching Minecraft version and mod loader
 - **Features:**
-  - Open the GUI anytime with `-` (`MINUS`, configurable in Keybinds)
   - Displays block icons, names, and full registry IDs (`modid:block_name`) across all installed mods
   - Search by block name or mod ID (e.g., `diamond`, `terramity`)
-  - Multi-select blocks, **All Blocks** / **Selected** tabs, and **Add Targeted Block** (adds the block you are looking at)
+  - Multi-select blocks, **All Blocks** / **Selected** tabs, and **Add Targeted Block**
   - Persists selected blocks in `config/baritoneminegui_selected.txt`
   - One-click **Start Mining** / **Stop Mining**
 
-📁 Source: [`baritone-mine-gui/`](./baritone-mine-gui)
+**Quick download links:**
+
+| Forge | Fabric | NeoForge |
+| :--- | :--- | :--- |
+| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-forge-1.0.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-fabric-1.0.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-neoforge-1.0.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-forge-1.0.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-fabric-1.0.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-neoforge-1.0.0.jar) |
+
+📁 Source: [`baritone-mine-gui/`](./baritone-mine-gui) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.21.1)
 
 ---
-
-## Downloads
-
-Download pre-built `.jar` files for your Minecraft version and mod loader from the [**Releases**](../../releases) page:
-- Each Release is organized by **Mod & Minecraft Version** (`1.20.1` / `1.21.1`) and includes **Forge**, **Fabric**, and **NeoForge** builds.
 
 ## Building from Source
 
 Each target has its own standalone Gradle project under `<mod>/<mc_version>/<loader>/`:
-- **Minecraft 1.20.1** (Java 17):
-  ```bash
-  gradle build
-  ```
-- **Minecraft 1.21.1** (Java 21):
-  ```bash
-  gradle build
-  ```
+- **Minecraft 1.20.1** (Java 17): `gradle build`
+- **Minecraft 1.21.1** (Java 21): `gradle build`
