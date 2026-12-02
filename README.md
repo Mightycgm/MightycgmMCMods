@@ -79,8 +79,8 @@ A one-click autorun utility for the **Universal Enchants** mod. When playing a n
   - `unlock_all_enchants.bat` — Windows 10/11 (uses built-in PowerShell; no Python required)
   - `unlock_all_enchants.py` — Python 3 (Windows / macOS / Linux)
 
-- **Quick Download:** [unlock_all_enchants.bat](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.bat) · [unlock_all_enchants.py](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.py)
-- 📁 Guide: [`tools/universal-enchants-unlocker/`](./tools/universal-enchants-unlocker)
+- **Quick Download:** [unlock_all_enchants.bat (Windows)](https://github.com/Mightycgm/MightycgmMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.bat) · [unlock_all_enchants.py (Python)](https://github.com/Mightycgm/MightycgmMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.py)
+- 📁 Guide: [`tools/universal-enchants-unlocker/`](./tools/universal-enchants-unlocker) · 📦 Release: [v1.0.0](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/universal-enchants-unlocker-v1.0.0)
 
 ---
 
