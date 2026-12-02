@@ -1,12 +1,24 @@
-# Mob Highlight
+# Mob Highlight (`mobhighlight`)
 
 **Supported Versions:** `1.20.1, 1.21.1 | Forge & Fabric & NeoForge`
 
-A client-side Minecraft mod that highlights entities with a glowing outline using a configurable range and strict entity whitelist GUI.
+## What is it?
+**Mob Highlight** is a lightweight, client-side entity highlighter that outlines nearby mobs, bosses, players, and custom-named entities with a glowing effect—making them easy to spot through terrain or dark caves without any server-side mod needed.
 
-## Keybinds
-- `H` — Toggle Entity Highlight On/Off
-- `Y` — Open Entity Highlight GUI
+## Features
+- **One-Key Toggle (`H`)** — Turn entity glowing highlights on or off anytime.
+- **In-Game GUI (`Y`)** — Search and toggle any vanilla or modded entity in your strict whitelist.
+- **Wildcard Support** — Add whole mods at once using `modid:*` (e.g., `cataclysm:*`, `alexscaves:*`).
+- **Custom Range & Filters** — Set detection range (`1` – `256` blocks) and toggle players / custom-named entities.
+- **Multi-Language** — Supports English (`en_us`) and Thai (`th_th`).
+
+## Requirements
+- **Minecraft:** `1.20.1` or `1.21.1`
+- **Mod Loader:** `Forge`, `Fabric`, or `NeoForge`
+- **Side:** Client-side only (no server installation required)
+- **Dependencies:**
+  - **Forge / NeoForge:** None
+  - **Fabric:** [Fabric API](https://modrinth.com/mod/fabric-api)
 
 ## Quick download links:
 

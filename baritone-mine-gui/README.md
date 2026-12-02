@@ -1,14 +1,24 @@
-# Baritone Mine GUI
+# Baritone Mine GUI (`baritoneminegui`)
 
 **Supported Versions:** `1.20.1, 1.21.1 | Forge & Fabric & NeoForge`
 
-A client-side GUI for Baritone `#mine` supporting all vanilla and modded blocks with block icons, search, multi-select, and one-click Start/Stop.
+## What is it?
+**Baritone Mine GUI** is a client-side graphical interface for **Baritone's** `#mine` command. It lets you visually search, select, and mine any vanilla or modded block without memorizing or typing block registry IDs in chat.
 
-## Keybinds
-- `-` (`MINUS`) — Open Baritone Mine GUI
+## Features
+- **Full Modpack Block Browser** — Lists all registered blocks with item icons, names, and full IDs (`modid:block_name`).
+- **Search & Tabs** — Filter by block name or mod ID, and switch between **All Blocks** and **Selected** tabs.
+- **Add Targeted Block** — Quickly add the block you are currently looking at.
+- **Saved Selection** — Persists your selected blocks in `config/baritoneminegui_selected.txt`.
+- **One-Click Control** — Start or stop Baritone `#mine` right from the GUI (`-` / `MINUS` by default).
 
 ## Requirements
-- **Baritone** for your matching Minecraft version and mod loader.
+- **Minecraft:** `1.20.1` or `1.21.1`
+- **Mod Loader:** `Forge`, `Fabric`, or `NeoForge`
+- **Side:** Client-side only
+- **Dependencies:**
+  - **Required:** [Baritone](https://github.com/cabaletta/baritone/releases) (matching your Minecraft version and mod loader)
+  - **Fabric only:** [Fabric API](https://modrinth.com/mod/fabric-api)
 
 ## Quick download links:
 

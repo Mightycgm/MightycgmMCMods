@@ -1,70 +1,91 @@
 # Mightycgm's Minecraft Mods
 
-A collection of lightweight client-side utility mods for **Minecraft 1.20.1** and **1.21.1** across **Forge**, **Fabric**, and **NeoForge**.
+A collection of lightweight, **client-side** quality-of-life mods and utilities for **Minecraft 1.20.1** and **1.21.1** across **Forge**, **Fabric**, and **NeoForge**.
 
 ---
 
 ## 1. Mob Highlight (`mobhighlight`)
 
-A lightweight client-side entity highlighter with an in-game GUI, customizable detection range, and strict entity whitelist.
+### What is it?
+**Mob Highlight** is a lightweight client-side utility mod that lets you highlight nearby mobs, bosses, players, or custom-named entities with a glowing outline through walls—without needing any server-side installation. It comes with a clean in-game GUI so you can search and pick exact mobs from any modpack on the fly.
 
-- **Supported Versions:** `1.20.1, 1.21.1 | Forge & Fabric & NeoForge`
-- **Keybinds:** `H` (Toggle Highlight) · `Y` (Open Highlight GUI)
-- **Features:**
-  - Toggle entity glowing highlight with a single keybind (`H` by default)
-  - In-game configuration & entity whitelist GUI (`Y` by default)
-  - Browse and search all registered mobs/entities across all installed mods
-  - Supports exact entity IDs (`minecraft:cow`), mod wildcards (`cataclysm:*`), players, and custom-named entities
-  - Configurable detection range (`1` – `256` blocks)
-  - Multi-language support (`en_us`, `th_th`)
+### Key Features
+- **One-Key Toggle (`H`)** — Instantly turn entity glowing highlights on or off anytime.
+- **In-Game Whitelist & Config GUI (`Y`)** — Browse every registered entity across vanilla and all installed mods, search by name or mod ID, and click to toggle them in your whitelist.
+- **Wildcard & Exact Filtering** — Supports exact IDs (e.g. `minecraft:creeper`, `cataclysm:ignis`) as well as mod-wide wildcards (e.g. `alexscaves:*`).
+- **Look-at Quick Add** — Easily target/filter specific mobs, custom-named entities, or other players.
+- **Adjustable Detection Range** — Customize the scan radius from `1` to `256` blocks.
+- **Multi-Language Support** — Includes English (`en_us`) and Thai (`th_th`) translations.
 
-**Quick download links:**
+### Requirements
+- **Minecraft:** `1.20.1` or `1.21.1`
+- **Mod Loader:** `Forge`, `Fabric`, or `NeoForge`
+- **Side:** Client-side only (works on both singleplayer and multiplayer servers without server installation)
+- **Dependencies:**
+  - **Forge / NeoForge:** None
+  - **Fabric:** [Fabric API](https://modrinth.com/mod/fabric-api) (matching your Minecraft version)
+
+### Quick download links:
 
 | Forge | Fabric | NeoForge |
 | :--- | :--- | :--- |
 | [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-neoforge-1.1.0.jar) |
 | [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-neoforge-1.1.0.jar) |
 
-📁 Source: [`mob-highlight/`](./mob-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.21.1)
+📁 Source & Details: [`mob-highlight/`](./mob-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.21.1)
 
 ---
 
 ## 2. Baritone Mine GUI (`baritoneminegui`)
 
-A client-side graphical interface for Baritone's `#mine` command supporting all vanilla and modded blocks.
+### What is it?
+**Baritone Mine GUI** is a client-side graphical interface for **Baritone's** `#mine` command. Instead of typing long modded block IDs in chat every time, you can visually browse, search, multi-select blocks (with icons), and start or stop mining with a single click.
 
-- **Supported Versions:** `1.20.1, 1.21.1 | Forge & Fabric & NeoForge`
-- **Keybind:** `-` (`MINUS`, Open Baritone Mine GUI)
-- **Requirement:** [Baritone](https://github.com/cabaletta/baritone) installed on the matching Minecraft version and mod loader
-- **Features:**
-  - Displays block icons, names, and full registry IDs (`modid:block_name`) across all installed mods
-  - Search by block name or mod ID (e.g., `diamond`, `terramity`)
-  - Multi-select blocks, **All Blocks** / **Selected** tabs, and **Add Targeted Block**
-  - Persists selected blocks in `config/baritoneminegui_selected.txt`
-  - One-click **Start Mining** / **Stop Mining**
+### Key Features
+- **Visual Block Browser** — Displays block icons, localized names, and full registry IDs (`modid:block_name`) for every vanilla and modded block in your pack.
+- **Fast Search & Filtering** — Search by block name or mod ID (e.g., `diamond`, `ancient_debris`, `terramity`).
+- **Multi-Select & Tabs** — Switch between **All Blocks** and **Selected** tabs to manage your mining list cleanly.
+- **Add Targeted Block** — One-click button to add the exact block you are currently looking at in-game.
+- **Persistent Selection** — Automatically saves your selected block list to `config/baritoneminegui_selected.txt`.
+- **One-Click Start / Stop** — Start mining all selected blocks or cancel Baritone's current mining/pathing task directly from the GUI (`-` / `MINUS` by default).
 
-**Quick download links:**
+### Requirements
+- **Minecraft:** `1.20.1` or `1.21.1`
+- **Mod Loader:** `Forge`, `Fabric`, or `NeoForge`
+- **Side:** Client-side only
+- **Dependencies:**
+  - **Required:** [Baritone](https://github.com/cabaletta/baritone/releases) installed for your matching Minecraft version and mod loader
+  - **Fabric only:** [Fabric API](https://modrinth.com/mod/fabric-api) (matching your Minecraft version)
+
+### Quick download links:
 
 | Forge | Fabric | NeoForge |
 | :--- | :--- | :--- |
 | [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-forge-1.0.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-fabric-1.0.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-neoforge-1.0.0.jar) |
 | [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-forge-1.0.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-fabric-1.0.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-neoforge-1.0.0.jar) |
 
-📁 Source: [`baritone-mine-gui/`](./baritone-mine-gui) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.21.1)
+📁 Source & Details: [`baritone-mine-gui/`](./baritone-mine-gui) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.21.1)
 
 ---
 
 ## 3. Universal Enchants Unlocker (`tools/universal-enchants-unlocker`)
 
-A one-click autorun utility for **Universal Enchants** that clears `"incompatible": []` across all enchantment `.json` configs in `config/universalenchants/`.
+### What is it?
+A one-click autorun utility for the **Universal Enchants** mod. When playing a new modpack with Universal Enchants, simply drop this script into `config/universalenchants/` and run it—it automatically clears `"incompatible": []` in every enchantment `.json` file across all mods so incompatible enchantments can be combined freely.
 
-- **Quick Download:** [unlock_all_enchants.bat](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.bat) (Windows) · [unlock_all_enchants.py](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.py) (Python)
-- **Usage:** Drop into `config/universalenchants/` and run! See [`tools/universal-enchants-unlocker/`](./tools/universal-enchants-unlocker)
+### Requirements
+- **Mod:** [Universal Enchants](https://modrinth.com/mod/universal-enchants) (run the game once so `config/universalenchants/` is generated)
+- **Runtime:**
+  - `unlock_all_enchants.bat` — Windows 10/11 (uses built-in PowerShell; no Python required)
+  - `unlock_all_enchants.py` — Python 3 (Windows / macOS / Linux)
+
+- **Quick Download:** [unlock_all_enchants.bat](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.bat) · [unlock_all_enchants.py](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.py)
+- 📁 Guide: [`tools/universal-enchants-unlocker/`](./tools/universal-enchants-unlocker)
 
 ---
 
 ## Building from Source
 
-Each target has its own standalone Gradle project under `<mod>/<mc_version>/<loader>/`:
+Each mod target has its own standalone Gradle project under `<mod>/<mc_version>/<loader>/`:
 - **Minecraft 1.20.1** (Java 17): `gradle build`
 - **Minecraft 1.21.1** (Java 21): `gradle build`
