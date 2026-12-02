@@ -54,6 +54,15 @@ A client-side graphical interface for Baritone's `#mine` command supporting all 
 
 ---
 
+## 3. Universal Enchants Unlocker (`tools/universal-enchants-unlocker`)
+
+A one-click autorun utility for **Universal Enchants** that clears `"incompatible": []` across all enchantment `.json` configs in `config/universalenchants/`.
+
+- **Quick Download:** [unlock_all_enchants.bat](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.bat) (Windows) · [unlock_all_enchants.py](https://raw.githubusercontent.com/Mightycgm/MightycgmMCMods/main/tools/universal-enchants-unlocker/unlock_all_enchants.py) (Python)
+- **Usage:** Drop into `config/universalenchants/` and run! See [`tools/universal-enchants-unlocker/`](./tools/universal-enchants-unlocker)
+
+---
+
 ## Building from Source
 
 Each target has its own standalone Gradle project under `<mod>/<mc_version>/<loader>/`:
