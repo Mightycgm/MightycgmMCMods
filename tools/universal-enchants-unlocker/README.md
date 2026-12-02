@@ -4,9 +4,9 @@ A one-click autorun utility for the **Universal Enchants** mod (`config/universa
 It automatically scans all enchantment `.json` files across every mod namespace and clears `"incompatible": []`, allowing all previously incompatible enchantments to be combined together.
 
 ## Quick Download
-- [unlock_all_enchants.bat (Windows)](https://github.com/Mightycgm/MightycgmMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.bat)
-- [unlock_all_enchants.py (Python)](https://github.com/Mightycgm/MightycgmMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.py)
-- 📦 Release Page: [universal-enchants-unlocker-v1.0.0](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/universal-enchants-unlocker-v1.0.0)
+- [unlock_all_enchants.bat (Windows)](https://github.com/Mightycgm/XerocMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.bat)
+- [unlock_all_enchants.py (Python)](https://github.com/Mightycgm/XerocMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.py)
+- 📦 Release Page: [universal-enchants-unlocker-v1.0.0](https://github.com/Mightycgm/XerocMCMods/releases/tag/universal-enchants-unlocker-v1.0.0)
 
 ## Usage
 

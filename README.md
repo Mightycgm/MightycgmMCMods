@@ -1,4 +1,4 @@
-# Mightycgm's Minecraft Mods
+# Xeroc's Minecraft Mods
 
 A collection of lightweight, **client-side** quality-of-life mods and utilities for **Minecraft 1.20.1** and **1.21.1** across **Forge**, **Fabric**, and **NeoForge**.
 
@@ -29,10 +29,10 @@ A collection of lightweight, **client-side** quality-of-life mods and utilities 
 
 | Forge | Fabric | NeoForge |
 | :--- | :--- | :--- |
-| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-neoforge-1.1.0.jar) |
-| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-neoforge-1.1.0.jar) |
+| [1.20.1 Forge](https://github.com/Mightycgm/XerocMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-forge-1.1.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/XerocMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-fabric-1.1.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/XerocMCMods/releases/download/mob-highlight-1.20.1/mobhighlight-1.20.1-neoforge-1.1.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/XerocMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-forge-1.1.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/XerocMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-fabric-1.1.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/XerocMCMods/releases/download/mob-highlight-1.21.1/mobhighlight-1.21.1-neoforge-1.1.0.jar) |
 
-📁 Source & Details: [`mob-highlight/`](./mob-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/mob-highlight-1.21.1)
+📁 Source & Details: [`mob-highlight/`](./mob-highlight) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/XerocMCMods/releases/tag/mob-highlight-1.20.1) · [1.21.1](https://github.com/Mightycgm/XerocMCMods/releases/tag/mob-highlight-1.21.1)
 
 ---
 
@@ -61,10 +61,10 @@ A collection of lightweight, **client-side** quality-of-life mods and utilities 
 
 | Forge | Fabric | NeoForge |
 | :--- | :--- | :--- |
-| [1.20.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-forge-1.0.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-fabric-1.0.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-neoforge-1.0.0.jar) |
-| [1.21.1 Forge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-forge-1.0.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-fabric-1.0.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/MightycgmMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-neoforge-1.0.0.jar) |
+| [1.20.1 Forge](https://github.com/Mightycgm/XerocMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-forge-1.0.0.jar) | [1.20.1 Fabric](https://github.com/Mightycgm/XerocMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-fabric-1.0.0.jar) | [1.20.1 NeoForge](https://github.com/Mightycgm/XerocMCMods/releases/download/baritone-mine-gui-1.20.1/baritoneminegui-1.20.1-neoforge-1.0.0.jar) |
+| [1.21.1 Forge](https://github.com/Mightycgm/XerocMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-forge-1.0.0.jar) | [1.21.1 Fabric](https://github.com/Mightycgm/XerocMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-fabric-1.0.0.jar) | [1.21.1 NeoForge](https://github.com/Mightycgm/XerocMCMods/releases/download/baritone-mine-gui-1.21.1/baritoneminegui-1.21.1-neoforge-1.0.0.jar) |
 
-📁 Source & Details: [`baritone-mine-gui/`](./baritone-mine-gui) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.20.1) · [1.21.1](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/baritone-mine-gui-1.21.1)
+📁 Source & Details: [`baritone-mine-gui/`](./baritone-mine-gui) · 📦 Releases: [1.20.1](https://github.com/Mightycgm/XerocMCMods/releases/tag/baritone-mine-gui-1.20.1) · [1.21.1](https://github.com/Mightycgm/XerocMCMods/releases/tag/baritone-mine-gui-1.21.1)
 
 ---
 
@@ -79,8 +79,8 @@ A one-click autorun utility for the **Universal Enchants** mod. When playing a n
   - `unlock_all_enchants.bat` — Windows 10/11 (uses built-in PowerShell; no Python required)
   - `unlock_all_enchants.py` — Python 3 (Windows / macOS / Linux)
 
-- **Quick Download:** [unlock_all_enchants.bat (Windows)](https://github.com/Mightycgm/MightycgmMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.bat) · [unlock_all_enchants.py (Python)](https://github.com/Mightycgm/MightycgmMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.py)
-- 📁 Guide: [`tools/universal-enchants-unlocker/`](./tools/universal-enchants-unlocker) · 📦 Release: [v1.0.0](https://github.com/Mightycgm/MightycgmMCMods/releases/tag/universal-enchants-unlocker-v1.0.0)
+- **Quick Download:** [unlock_all_enchants.bat (Windows)](https://github.com/Mightycgm/XerocMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.bat) · [unlock_all_enchants.py (Python)](https://github.com/Mightycgm/XerocMCMods/releases/download/universal-enchants-unlocker-v1.0.0/unlock_all_enchants.py)
+- 📁 Guide: [`tools/universal-enchants-unlocker/`](./tools/universal-enchants-unlocker) · 📦 Release: [v1.0.0](https://github.com/Mightycgm/XerocMCMods/releases/tag/universal-enchants-unlocker-v1.0.0)
 
 ---
 
